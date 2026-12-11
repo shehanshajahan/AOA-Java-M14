@@ -30,7 +30,6 @@ A single integer – number of distinct ways to reach step n.
 ## Program:
 ```java
 /*
-Program to implement Reverse a String
 Developed by: Shehan Shajahan
 Register Number: 212223240154
 */

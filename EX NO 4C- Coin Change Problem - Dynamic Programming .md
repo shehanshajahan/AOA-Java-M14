@@ -24,7 +24,6 @@ You may assume that you have an infinite number of each kind of coin.
 ## Program:
 ```java
 /*
-Program to implement Reverse a String
 Developed by: Shehan Shajahan
 Register Number: 212223240154
 */
